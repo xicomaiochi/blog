@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Meta Tags on Beautiful Hugo</title>
+		<link>http://localhost:1313/tags/meta-tags/</link>
+		<description>Recent content in Meta Tags on Beautiful Hugo</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+			<managingEditor>youremail@domain.com (Some Person)</managingEditor>
+		
+		
+			<webMaster>youremail@domain.com (Some Person)</webMaster>
+		
+		
+		
+			<lastBuildDate>Sun, 10 May 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/meta-tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Manage robot meta tags an limit AI Overview from using page contents</title>
+				<link>http://localhost:1313/post/2026-05-10-meta-ai-search-summary-limits/</link>
+				<pubDate>Sun, 10 May 2026 00:00:00 +0000</pubDate><author>youremail@domain.com (Some Person)</author>
+				<guid>http://localhost:1313/post/2026-05-10-meta-ai-search-summary-limits/</guid>
+				<description>&lt;h2 id=&#34;purpose&#34;&gt;Purpose&lt;/h2&gt;&#xA;&lt;p&gt;This feature provides two main improvements.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Allows the management of &lt;code&gt;&amp;lt;meta name=&amp;quot;robots&amp;quot;....&amp;gt;&lt;/code&gt; tags using front matter.&lt;/li&gt;&#xA;&lt;li&gt;Allows the management of the meta tags related to SEO AI Summary creation.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;considerations-when-enabling-this-feature-for-ai-summary-control&#34;&gt;Considerations when enabling this feature for AI Summary control&lt;/h2&gt;&#xA;&lt;p&gt;Enabling this features may impact how your site or pages are indexed. This will&#xA;depend on how the various search engines react to having the AI Overview denied&#xA;access to page content. I would suggest you read some of the references at the&#xA;end of this post.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
