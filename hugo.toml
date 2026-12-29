@@ -55,6 +55,10 @@ enableGitInfo = false
 #   [HTTPCache.cache.for]
 #     includes = ["**"]
 
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
+
 [Params]
   subtitle = "Testando voltar ao passado, talvez construir um futuro?"
   mainSections = ["posts", "recipe"]
