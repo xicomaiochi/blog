@@ -1,7 +1,7 @@
 # This gets overridden when building for production
 baseurl = "http://localhost:1313/"
-DefaultContentLanguage = "en"
-title = "Beautiful Hugo"
+DefaultContentLanguage = "pt-br"
+title = "Blog do Xico"
 enableGitInfo = false
 
 [[module.imports]]
@@ -56,8 +56,8 @@ enableGitInfo = false
 #     includes = ["**"]
 
 [Params]
-  subtitle = "Build a beautiful and simple website in minutes"
-  mainSections = ["post", "recipe"]
+  subtitle = "Testando voltar ao passado, talvez construir um futuro?"
+  mainSections = ["posts", "recipe"]
   logo = "/img/avatar-icon.png" # Expecting square dimensions
   favicon = "/img/favicon.ico"
   # share_img = "/img/share.jpg" # Default social image, used instead of logo
@@ -97,19 +97,19 @@ enableGitInfo = false
 # For AI search summary limits, see [Params.seo] in the SEO & i18n docs.
 
 [Params.author]
-  name = "Some Person"
-  website = "yourwebsite.com"
-  email = "youremail@domain.com"
-  github = "halogenica/beautifulhugo"
-  twitter = "username"
-  linkedin = "in/username" # company/username
+  name = "Xico"
+  website = "blog.maiochi.cc"
+  email = "blog@maiochi.cc"
+#  github = "halogenica/beautifulhugo"
+#  twitter = "username"
+#  linkedin = "in/username" # company/username
 
 # Any platform the built-in registry does not cover. "icon" is a CSS class,
 # so a site can also load its own icon font from head_custom.html.
-[[Params.author.custom]]
-  href = "https://matrix.to/#/@username:example.org"
-  title = "Matrix"
-  icon = "fas fa-comments"
+#[[Params.author.custom]]
+#  href = "https://matrix.to/#/@username:example.org"
+#  title = "Matrix"
+#  icon = "fas fa-comments"
 
 [markup.highlight]
   noClasses = false
@@ -156,82 +156,6 @@ enableGitInfo = false
   [markup.goldmark.extensions.passthrough.delimiters]
     block = [['\[', '\]'], ['$$', '$$']]
     inline = [['\(', '\)']]
-
-[[menu.main]]
-    identifier = "setup"
-    name = "Setup"
-    weight = 1
-
-[[menu.main]]
-    parent = "setup"
-    name = "Configuration"
-    url = "page/configuration/"
-    weight = 1
-
-[[menu.main]]
-    parent = "setup"
-    name = "Pages & Layouts"
-    url = "page/pages-and-layouts/"
-    weight = 2
-
-[[menu.main]]
-    parent = "setup"
-    name = "Theming"
-    url = "page/theming/"
-    weight = 3
-
-[[menu.main]]
-    parent = "setup"
-    name = "SEO & i18n"
-    url = "page/seo-and-i18n/"
-    weight = 4
-
-[[menu.main]]
-    parent = "setup"
-    name = "Comments & Social"
-    url = "page/comments-and-social/"
-    weight = 5
-
-[[menu.main]]
-    identifier = "features"
-    name = "Features"
-    weight = 2
-
-[[menu.main]]
-    parent = "features"
-    name = "Shortcodes"
-    url = "page/shortcodes/"
-    weight = 1
-
-[[menu.main]]
-    parent = "features"
-    name = "Code Blocks"
-    url = "page/code-blocks/"
-    weight = 2
-
-[[menu.main]]
-    parent = "features"
-    name = "Markdown Extensions"
-    url = "page/markdown-extensions/"
-    weight = 3
-
-[[menu.main]]
-    parent = "features"
-    name = "Figures & Galleries"
-    url = "page/figures-and-galleries/"
-    weight = 4
-
-[[menu.main]]
-    parent = "features"
-    name = "Math & Diagrams"
-    url = "page/math-and-diagrams/"
-    weight = 5
-
-[[menu.main]]
-    parent = "features"
-    name = "Publications"
-    url = "publication/"
-    weight = 6
 
 [[menu.main]]
     identifier = "blog"
