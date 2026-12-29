@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Vida on Beautiful Hugo</title>
+		<link>http://localhost:1313/tags/vida/</link>
+		<description>Recent content in Vida on Beautiful Hugo</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+			<managingEditor>youremail@domain.com (Some Person)</managingEditor>
+		
+		
+			<webMaster>youremail@domain.com (Some Person)</webMaster>
+		
+		
+		
+			<lastBuildDate>Wed, 23 Dec 2026 22:33:37 -0300</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/vida/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>MathJax per-page override</title>
+				<link>http://localhost:1313/post/novo-post/</link>
+				<pubDate>Wed, 23 Dec 2026 10:00:00 +0200</pubDate><author>youremail@domain.com (Some Person)</author>
+				<guid>http://localhost:1313/post/novo-post/</guid>
+				<description>Demonstrates overriding the site-level math engine to use MathJax on a single post.</description>
+			</item>
+	</channel>
+</rss>

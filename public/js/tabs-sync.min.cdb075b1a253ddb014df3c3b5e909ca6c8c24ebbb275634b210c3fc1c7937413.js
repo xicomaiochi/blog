@@ -1,0 +1,1 @@
+document.addEventListener("shown.bs.tab",e=>{const t=e.target,n=t?.dataset?.tabGroup,s=t?.dataset?.tabKey;if(!n||!s)return;document.querySelectorAll(".tabs-shortcode .nav-link").forEach(e=>{if(e===t)return;if(e.dataset.tabGroup!==n||e.dataset.tabKey!==s)return;if(e.classList.contains("active"))return;bootstrap.Tab.getOrCreateInstance(e).show()})})
