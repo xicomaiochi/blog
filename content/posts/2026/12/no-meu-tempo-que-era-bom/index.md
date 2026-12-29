@@ -1,7 +1,7 @@
 ---
 title: "no meu tempo que era bom"
 date: 2026-12-26T20:37:33-03:00
-draft: true
+draft: false
 tags: ["internet", "reflexão"]
 ---
 
