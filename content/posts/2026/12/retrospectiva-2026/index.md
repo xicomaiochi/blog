@@ -1,7 +1,7 @@
 ---
 title: "Retrospectiva 2026"
 date: 2026-12-31T03:10:58-03:00
-draft: true
+draft: false
 tags: []
 images: ["retrospectiva-2026-01.webp"]
 ---
