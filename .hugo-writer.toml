@@ -1,0 +1,8 @@
+image_name = "{original}"
+image_max_width = 2048
+image_format = "webp"
+image_quality = 82
+strip_metadata = true
+featured_field = "images"
+featured_default = "first"
+ga4_property = ""
